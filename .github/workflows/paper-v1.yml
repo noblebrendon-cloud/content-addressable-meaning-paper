@@ -10,7 +10,7 @@ env:
   GH_REPO: noblebrendon-cloud/content-addressable-meaning-paper
 jobs:
   publish:
-    if: github.repository == 'noblebrendon-cloud/content-addressable-meaning-paper' && github.event.before == 'a785e38429a32b9dd58252b3628f3a2079b30646' && github.run_attempt == 1
+    if: github.repository == 'noblebrendon-cloud/content-addressable-meaning-paper' && github.event.before == '83ca3e6e7bbaac200cda751f9094c59266452647' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -22,9 +22,9 @@ jobs:
         run: |
           set -euo pipefail
           test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
-          test "$(gh api "repos/$GH_REPO/git/commits/$GITHUB_SHA" --jq '.parents[].sha')" = "$TARGET"
+          test "$(gh api "repos/$GH_REPO/git/commits/$GITHUB_SHA" --jq '.parents[].sha')" = "83ca3e6e7bbaac200cda751f9094c59266452647"
           for file in "$STEM.pdf" "$STEM.zip"; do
-            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/$file?ref=$TARGET" > "$file"
+            gh api "repos/$GH_REPO/contents/$file?ref=$TARGET" --jq .content | base64 --decode > "$file"
           done
           cat > expected.txt <<'EOF'
           94a616d856a82429ba45f8fed4de57ea70f8e61cba26ca250005daca3445539b  Content-Addressable-Meaning-Paper-v1.0.pdf
