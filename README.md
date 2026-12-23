@@ -4,7 +4,7 @@
 
 **Brendon R. Coleman · Working paper v1.0 · December 22, 2026**
 
-[Read the paper](Content-Addressable-Meaning-Paper-v1.0.pdf) · [Download the reproduction package](https://github.com/noblebrendon-cloud/content-addressable-meaning-paper/releases/download/v1.0/Content-Addressable-Meaning-Paper-v1.0.zip) · [Research page](https://brendonrcoleman.com/research/content-addressable-meaning/) · [BibTeX](CITATION.bib)
+[Paper DOI 10.5281/zenodo.25548528](https://doi.org/10.5281/zenodo.25548528) · [Read the paper](Content-Addressable-Meaning-Paper-v1.0.pdf) · [Download the reproduction package](https://github.com/noblebrendon-cloud/content-addressable-meaning-paper/releases/download/v1.0/Content-Addressable-Meaning-Paper-v1.0.zip) · [Research page](https://brendonrcoleman.com/research/content-addressable-meaning/) · [BibTeX](CITATION.bib)
 
 ## Research question
 
@@ -34,7 +34,9 @@ A successful run checks 24 listed files, verifies 11 original files, runs 62 tes
 
 ## Citation and provenance
 
-Coleman, Brendon R. (2026). *Content-Addressable Meaning for Backlog Requirements: A Controlled Experiment in Semantic Normalization and Provenance* (Working paper, version 1.0). [Research page](https://brendonrcoleman.com/research/content-addressable-meaning/).
+Coleman, Brendon R. (2026). *Content-Addressable Meaning for Backlog Requirements: A Controlled Experiment in Semantic Normalization and Provenance* (Working paper, version 1.0). Zenodo. [https://doi.org/10.5281/zenodo.25548528](https://doi.org/10.5281/zenodo.25548528)
+
+Use this version DOI to cite the experiment as released. The [all-versions DOI](https://doi.org/10.5281/zenodo.25548527) points to the latest version of the paper.
 
 The first draft appeared on December 18, 2026. Version 1.0 preserves the experiment, logs and measurements. [DOI 10.5281/zenodo.25315015](https://doi.org/10.5281/zenodo.25315015) identifies the [original software v0.1.0](https://github.com/noblebrendon-cloud/content-addressable-meaning/releases/tag/v0.1.0) only.
 
